@@ -11,7 +11,7 @@
 
 Staff Software Engineer at [talabat](https://corporate.talabat.com/) (part of Delivery Hero) and a Google Developer Expert in Flutter & Dart. Based in Dubai and originally from Hungary, I am an engineering leader with a focus on mentorship, developer enablement, and helping startups adopt the right technologies to scale their engineering practices effectively.
 
-My current focus is on integrating AI solutions across the Software Development Life Cycle (SDLC), building agentic workflows, and leading internal workshops on automation and AI-assisted programming. I am passionate about sharing knowledge by speaking at conferences, organizing community meetups for [Flutter Abu Dhabi and Dubai](https://www.meetup.com/flutter-ad/), and teaching Hungary's first [Flutter University class](https://github.com/bmeaut/VIAUAV45).
+My current focus is on integrating AI solutions across the Software Development Life Cycle (SDLC), building agentic workflows, and leading internal workshops on automation and AI-assisted programming. Outside talabat, I run hands-on workshops on agentic development, and mentor startups in the Google for Startups AI-First Accelerator. I am passionate about sharing knowledge by speaking at conferences and organizing community meetups for [Flutter Abu Dhabi and Dubai](https://www.meetup.com/flutter-ad/), and I co-created Hungary's first [Flutter University class](https://github.com/bmeaut/VIAUAV45).
 
 
 <h4 align="left">📫 Connect with me</h3>
@@ -23,7 +23,7 @@ My current focus is on integrating AI solutions across the Software Development 
 </p>
 
 ## 🎓 Flutter University class in Hungary 
-In 2020, I co-created Hungary's first [Flutter University class](https://github.com/bmeaut/VIAUAV45) at the [Budapest University of Technology and Economics](https://www.bme.hu/?language=en). At present, I’m still lecturing and have taught over **800+** computer software engineering students in **9 semesters**, providing them with a strong foundation to start their careers in Dart and Flutter. 💙
+In 2020, I co-created Hungary's first [Flutter University class](https://github.com/bmeaut/VIAUAV45) at the [Budapest University of Technology and Economics](https://www.bme.hu/?language=en). Since 2020, the class has educated **800+** computer software engineering students, giving them a strong foundation to start their careers in Dart and Flutter. 💙
 Recently, we convinced the University to make the materials open source, and I aim to keep improving and sharing them with the wider community.
 - [GitHub - University Material for the Flutter-based Software Development subject](https://github.com/bmeaut/VIAUAV45)
 - Impact: **800+** people trained
@@ -32,7 +32,19 @@ Recently, we convinced the University to make the materials open source, and I a
 </p>
 
 <details open>
-  <summary><h2>🌍 Conferences ⏬</h2></summary>
+  <summary><h2>🌍 Conferences/Workshops ⏬</h2></summary>
+
+  #### 2026.11.19 - GDG on Campus Bath Spa University RAK - [Terminal Tips and Tricks for Agentic Development](https://gdg.community.dev/events/details/google-gdg-on-campus-bath-spa-university-ras-al-khaimah-united-arab-emirates-presents-terminal-tips-and-tricks-for-agentic-development/)
+The 2-hour hands-on workshop was held at Bath Spa University's campus in Ras Al Khaimah for about 80 computing students. Each student built a small crossword game with Google's Antigravity CLI in Cloud Shell, and practised the habits that keep them in charge of the agent.
+
+- [Codelab](https://gerfalcon.github.io/portfolio/codelabs/terminal-crossword/)
+- [Practice repo](https://github.com/gerfalcon/terminal-tips-w-agy)
+- [Event link](https://gdg.community.dev/events/details/google-gdg-on-campus-bath-spa-university-ras-al-khaimah-united-arab-emirates-presents-terminal-tips-and-tricks-for-agentic-development/)
+- Impact: about **80** students trained
+
+<p align="center">
+<img src="images/2026-11-19-gdgoc-bath-spa-rak.jpg" alt="GDG on Campus Bath Spa University RAK - Terminal Tips and Tricks for Agentic Development" width="600"/>
+</p>
 
   #### 2025.12.15 - Devfest Dubai 2025/Mobile Developers Week (Droidcon/Gov AI Summit) - [Code and Deploy Anything with Gemini CLI](https://mobiledevelopersweek.com/)
 The 90-minute session (originally planned as a workshop) focused on the Gemini CLI and was held at the Mobile Developers Week (droidCon Abu Dhabi & Gov: AI Summit) in Abu Dhabi. The event brought together 60+ talented experts and 1,000 attendees from around the world.
@@ -44,11 +56,11 @@ The 90-minute session (originally planned as a workshop) focused on the Gemini C
 <img src="https://github.com/user-attachments/assets/ffac964c-1f61-40ca-ac97-f0c8ce6e0526" alt="DevFest Dubai - MDW 2025" width="600"/>
 </p>   
   
-  #### 2025.12.13 - 3k Developers Initiative - [Code and Deploy Anything with Gemini CLI](https://cloudonair.withgoogle.com/events/three-thousand-dev-initiative)
+  #### 2025.12.13 - 3000 Developers Initiative, Riyadh - [Code and Deploy Anything with Gemini CLI](https://cloudonair.withgoogle.com/events/three-thousand-dev-initiative)
 The 2-hour hands-on workshop focused on using the Gemini CLI, where participants learned to code and deploy with it and explored topics such as MCPs and Extensions. Additionally, we also reviewed the latest updates on session management.
 The workshop was part of the 3000 Developers Initiative, a program designed to empower and upskill 3000 Saudi developers and tech enthusiasts.
 
-- [Workshop link]([https://docs.google.com/document/d/1hRYIGLD4ZkFzMzyvUjzfEqZiBxrLLSr9NLGdtLtx0ho/edit?usp=sharing](https://cloudonair.withgoogle.com/events/three-thousand-dev-initiative))
+- [Event link](https://cloudonair.withgoogle.com/events/three-thousand-dev-initiative)
 - Impact: **30+** people trained 
 
 <p align="center">
@@ -77,7 +89,7 @@ The 90-minute hands-on workshop was held at Zayed University in Dubai and focuse
 <img src="https://github.com/user-attachments/assets/eb511404-4028-4ef9-82c5-33341caae190" alt="devfest_uae_2025" width="600"/>
 </p>   
 
-  #### 2024.05.29 - FlutterNinja Tokyo 25 - [KonMari your Flutter code using DCM](https://flutterninjas.dev/)
+  #### 2025.05.29 - FlutterNinjas Tokyo 2025 - [KonMari your Flutter code using DCM](https://flutterninjas.dev/)
 As Flutter projects scale, code clutter increases: unused files, oversized widgets, and spaghetti dependencies slow down development. What if we could organize our codebase like we tidy our homes?
 Inspired by Marie Kondo’s KonMari Method, in this talk, we explored organizing and maintaining Flutter codebases using DCM (Design Code Metrics).
 
@@ -88,13 +100,12 @@ Inspired by Marie Kondo’s KonMari Method, in this talk, we explored organizing
 <img src="https://github.com/user-attachments/assets/ad6dc150-6aa1-4f62-af35-9b189f54609e" alt="drawing" width="600"/>
 </p>   
   
-  #### 2024.07.05 - Fluttercon Berlin 24 - [Migrating 2+ Million Daily Users to Flutter with 50+ Engineers](https://fluttercon.dev/csongor-vogel/)
-What an honor to share [talabat](https://www.talabat.com/uae)'s #Flutter migration journey at [Fluttercon 24](https://fluttercon.dev/), in Berlin alongside other amazing talks!
+  #### 2024.07.05 - Fluttercon Berlin 24 - [Migrating 2+ Million Daily Users to Flutter with 50+ Engineers](https://www.youtube.com/watch?v=BL_8kq-1xK8)
+What an honor to share [talabat](https://www.talabat.com/uae)'s #Flutter migration journey at [Fluttercon 24](https://fluttercon.dev/) in Berlin, co-presented with Bruno Reginato and Lucas Britto!
 We covered our strategic add-to-app approach, key challenges, and how we empowered 50+ mobile engineers. We emphasized fostering a culture of education, setting clear quality standards, investing in the developer experience, and how experimentation helped us roll out our Flutter screens while millions of users continued to use our app.
 We hope our insights and lessons prove Flutter’s enterprise viability and inspire others to transition to Flutter.
 
-- [Video recording](https://www.droidcon.com/2024/09/03/migrating-2-million-daily-users-to-flutter-with-50-engineers/)
-- [Abstract](https://fluttercon.dev/csongor-vogel/)
+- [Video recording](https://www.youtube.com/watch?v=BL_8kq-1xK8)
 - Impact: **300+** people attended 
 
 <p align="center">
@@ -107,22 +118,10 @@ We hope our insights and lessons prove Flutter’s enterprise viability and insp
   - [X - @flutter_mena](https://x.com/flutter_mena)
   - [Youtube - @FlutterMENA](https://youtube.com/@FlutterMENA)
   - [Instagram - @flutter_mena](https://instagram.com/flutter_mena)
+  - [Video recording of my talk: The Joy of Functional Programming in Dart - Still Joyful (2024)](https://www.youtube.com/watch?v=wPQRHuHExD8)
 
 
-  #### 2023.07.09 - Fluttercon Berlin 23 - [The Joy of Functional Programming in Dart](https://www.droidcon.com/2023/08/07/the-joy-of-functional-programming-in-dart/)
-At [Fluttercon 23](https://fluttercon.dev/), with over **1000+ developers and 75 talks and workshops over 3 days**, I had the chance to showcase how Dart, our favorite language, supports functional programming.
-The topic generated a lot of discussion, and my talk was [**referenced** in the official Dart team's **Dart v3.1 retrospective**](https://medium.com/dartlang/dart-3-1-a-retrospective-on-functional-style-programming-in-dart-3-a1f4b3a7cdda).
-- [Video recording (droidcon/fluttercon)](https://www.droidcon.com/2023/08/07/the-joy-of-functional-programming-in-dart/)
-- [Video recording (my YouTube channel)](https://www.youtube.com/watch?v=7eQ3eAyq8pQ&t=389s&ab_channel=CsongorVogel)
-- [Slides (Speaker Deck)](https://speakerdeck.com/gerfalcon/the-joy-of-functional-programming-in-dart-number-ftcon23)
-- [Code samples](https://github.com/gerfalcon/fp_playground)
-- Impact: **100+** people attended,   **950+** online views  (**350+** on the fluttercon site and **600+** on my YouTube channel) 
-
-<p align="center">
-<img src="https://github.com/gerfalcon/gerfalcon/assets/15221068/897fc049-8ad8-413b-99a0-9438cdb5fbfb" alt="drawing" width="600"/>
-</p>
-
-#### 2023.12.09 -  Flutter Conf India 23 - [The Joy of Functional Programming in Dart](https://flutterconf.in/home)
+  #### 2023.12.09 -  Flutter Conf India 23 - [The Joy of Functional Programming in Dart](https://flutterconf.in/home)
 At [Flutter Conf India 23](https://flutterconf.in/), I had the opportunity as a speaker to share my knowledge on functional programming in Dart with more than **650+ attendees**.
 After my talk, I received a lot of questions and feedback, which I [could pass on further to Sandro Maglione](https://x.com/GerfalconVogel/status/1735712341575045486?s=20), the creator of [fpdart](https://pub.dev/packages/fpdart), to create a feedback loop between him & the community.
 - Video recording (soon)
@@ -133,13 +132,25 @@ After my talk, I received a lot of questions and feedback, which I [could pass o
 <p align="center">
 <img src="https://github.com/gerfalcon/gerfalcon/assets/15221068/ed9c41ce-bdab-4b19-a15f-7c6b0e6aad7e" alt="drawing" width="600"/>
 </p>
+
+#### 2023.07.09 - Fluttercon Berlin 23 - [The Joy of Functional Programming in Dart](https://www.youtube.com/watch?v=7eQ3eAyq8pQ)
+At [Fluttercon 23](https://fluttercon.dev/), with over **1000+ developers and 75 talks and workshops over 3 days**, I had the chance to showcase how Dart, our favorite language, supports functional programming.
+The topic generated a lot of discussion.
+- [Video recording](https://www.youtube.com/watch?v=7eQ3eAyq8pQ&t=389s&ab_channel=CsongorVogel)
+- [Slides (Speaker Deck)](https://speakerdeck.com/gerfalcon/the-joy-of-functional-programming-in-dart-number-ftcon23)
+- [Code samples](https://github.com/gerfalcon/fp_playground)
+- Impact: **100+** people attended,   **950+** online views  (**350+** on the fluttercon site and **600+** on my YouTube channel) 
+
+<p align="center">
+<img src="https://github.com/gerfalcon/gerfalcon/assets/15221068/897fc049-8ad8-413b-99a0-9438cdb5fbfb" alt="drawing" width="600"/>
+</p>
 </details>
 
 
 <details open>
   <summary><h2>🗣️ Meetups ⏬</h2></summary>
   
-#### 2024.03.05 [TECHTALK: Get Big, Get Fast: Flutter at Large Scale](https://www.linkedin.com/events/talabattechtalk-theflutterediti7167871383404843008/comments/) 
+#### 2024.03.05 [talabat TECHTALK Cairo: Flutter at World Expo 2020 Dubai](https://www.linkedin.com/events/talabattechtalk-theflutterediti7167871383404843008/comments/) 
 I attended as a speaker at the Flutter edition talabat TECHTALK meetup in Cairo, Egypt, with over 50+ participants, where I shared the story of the biggest POC we ever built using Flutter, which proved that Flutter could offer a good experience for the **24 million visitors** of the [World Expo 2020 Dubai](https://www.expo2020dubai.com/) and ensured that we could build our future on top of it. Besides that, I was also one of the panelists of a live Q&A, AKA Fishbowl, where we answered over 40+ questions related to Flutter from the participants.
   
 - [Video recording](https://youtu.be/htdlYqYs9sg?si=LQtkmdwYZpPD2Mdb)
@@ -296,16 +307,9 @@ It details how to integrate Gemma using the flutter_gemma package, focusing on o
 The article provides a step-by-step guide to building an offline menu translator app, covering model downloading, chat instance creation, and response generation.
 
 - [Article](https://medium.com/@vogelcsongorbenedek/using-gemma-for-flutter-apps-91f746e3347c)
+- [Code (offline_menu_translator)](https://github.com/gerfalcon/offline_menu_translator)
 <p align="center">
 <img width="500" alt="Using Gemma for Flutter apps" src="https://github.com/user-attachments/assets/9335d10a-032e-4c0f-a2ce-65fb5d50cb05">
-</p>
-
-
-#### 2021.08.18 [What is Flutter and why is it a great tool for developers?](https://www.ffnext.io/blog/what-is-flutter-and-why-is-it-a-great-tool-for-developers)
-In this article, I gathered with my Flutter developer colleagues what we love about Flutter. 
-- [Article](https://www.ffnext.io/blog/what-is-flutter-and-why-is-it-a-great-tool-for-developers)
-<p align="center">
-<img width="500" alt="What is Flutter and why is it a great tool for developer" src="https://github.com/gerfalcon/gerfalcon/assets/15221068/9e12d5c2-410f-4764-b27d-513f39a4f33f">
 </p>
 
 
@@ -327,6 +331,14 @@ who are wondering where to head in 2022 in the seemingly endless maze of creatin
 - [Article](https://www.ffnext.io/blog/flutter-web-vs-angular-a-comprehensive-analysis-of-what-to-use-in-2022)
 <p align="center">
 <img width="500" alt="Flutter Web vs. Angular" src="https://github.com/gerfalcon/gerfalcon/assets/15221068/34dc8aef-601b-4ab3-9de1-d5b0b194ea44">
+</p>
+
+
+#### 2021.08.18 [What is Flutter and why is it a great tool for developers?](https://www.ffnext.io/blog/what-is-flutter-and-why-is-it-a-great-tool-for-developers)
+In this article, I gathered with my Flutter developer colleagues what we love about Flutter. 
+- [Article](https://www.ffnext.io/blog/what-is-flutter-and-why-is-it-a-great-tool-for-developers)
+<p align="center">
+<img width="500" alt="What is Flutter and why is it a great tool for developer" src="https://github.com/gerfalcon/gerfalcon/assets/15221068/9e12d5c2-410f-4764-b27d-513f39a4f33f">
 </p>
 
 </details>
