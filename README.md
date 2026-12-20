@@ -11,7 +11,7 @@
 
 Staff Software Engineer at [talabat](https://corporate.talabat.com/) (part of Delivery Hero) and a Google Developer Expert in Flutter & Dart. Based in Dubai and originally from Hungary, I am an engineering leader with a focus on mentorship, developer enablement, and helping startups adopt the right technologies to scale their engineering practices effectively.
 
-My current focus is on integrating AI solutions across the Software Development Life Cycle (SDLC), building agentic workflows, and leading internal workshops on automation and AI-assisted programming. Outside talabat, I run hands-on workshops on agentic development, and mentor startups in the Google for Startups AI-First Accelerator. I am passionate about sharing knowledge by speaking at conferences, organizing community meetups for [Flutter Abu Dhabi and Dubai](https://www.meetup.com/flutter-ad/), and teaching Hungary's first [Flutter University class](https://github.com/bmeaut/VIAUAV45).
+My current focus is on integrating AI solutions across the Software Development Life Cycle (SDLC), building agentic workflows, and leading internal workshops on automation and AI-assisted programming. Outside talabat, I run hands-on workshops on agentic development, and mentor startups in the Google for Startups AI-First Accelerator. I am passionate about sharing knowledge by speaking at conferences and organizing community meetups for [Flutter Abu Dhabi and Dubai](https://www.meetup.com/flutter-ad/), and I co-created Hungary's first [Flutter University class](https://github.com/bmeaut/VIAUAV45).
 
 
 <h4 align="left">📫 Connect with me</h3>
@@ -23,7 +23,7 @@ My current focus is on integrating AI solutions across the Software Development 
 </p>
 
 ## 🎓 Flutter University class in Hungary 
-In 2020, I co-created Hungary's first [Flutter University class](https://github.com/bmeaut/VIAUAV45) at the [Budapest University of Technology and Economics](https://www.bme.hu/?language=en). At present, I’m still lecturing and have taught over **800+** computer software engineering students since 2020, providing them with a strong foundation to start their careers in Dart and Flutter. 💙
+In 2020, I co-created Hungary's first [Flutter University class](https://github.com/bmeaut/VIAUAV45) at the [Budapest University of Technology and Economics](https://www.bme.hu/?language=en). Since 2020, the class has educated **800+** computer software engineering students, giving them a strong foundation to start their careers in Dart and Flutter. 💙
 Recently, we convinced the University to make the materials open source, and I aim to keep improving and sharing them with the wider community.
 - [GitHub - University Material for the Flutter-based Software Development subject](https://github.com/bmeaut/VIAUAV45)
 - Impact: **800+** people trained
