@@ -35,7 +35,7 @@ Recently, we convinced the University to make the materials open source, and I a
   <summary><h2>🌍 Conferences/Workshops ⏬</h2></summary>
 
   #### 2026.11.19 - GDG on Campus Bath Spa University RAK - [Terminal Tips and Tricks for Agentic Development](https://gdg.community.dev/events/details/google-gdg-on-campus-bath-spa-university-ras-al-khaimah-united-arab-emirates-presents-terminal-tips-and-tricks-for-agentic-development/)
-The 2-hour hands-on workshop was held at Bath Spa University's campus in Ras Al Khaimah for about 80 computing students. Each student built a small crossword game with Google's Antigravity CLI in Cloud Shell, and practised the habits that keep them in charge of the agent: reading the plan before the code, having a second agent review the work, running the checks themselves, and keeping the work in the repo instead of the session.
+The 2-hour hands-on workshop was held at Bath Spa University's campus in Ras Al Khaimah for about 80 computing students. Each student built a small crossword game with Google's Antigravity CLI in Cloud Shell, and practised the habits that keep them in charge of the agent.
 
 - [Codelab](https://gerfalcon.github.io/portfolio/codelabs/terminal-crossword/)
 - [Practice repo](https://github.com/gerfalcon/terminal-tips-w-agy)
